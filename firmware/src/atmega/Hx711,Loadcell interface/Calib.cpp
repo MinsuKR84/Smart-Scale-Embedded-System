@@ -162,10 +162,6 @@ bool DoCalibration(DualScale& scale, LiquidCrystal_I2C& lcdStatus)
   scale.factorL = fL;
   scale.factorR = fR;
 
-  // total은 wL+wR로 쓰기 위해 a=b=1
-  scale.a_coef = 1.0f;
-  scale.b_coef = 1.0f;
-
   // 결과 표시
   lcdStatus.clear();
   lcdStatus.setCursor(0, 0);
